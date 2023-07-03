@@ -12,7 +12,7 @@ El archivo `server.properties` es una parte crucial de la configuración de un s
 
 Los backups de los mundos del servidor son esenciales para asegurar la integridad de tus datos y proteger contra posibles pérdidas. Shadow-Network facilita la gestión automática de los backups de los mundos del servidor. Nuestra aplicación programará automáticamente la creación periódica de backups, asegurando que siempre tengas copias actualizadas de tus mundos. Además, tendrás la opción de restaurar backups anteriores en caso de ser necesario.
 
-## [Creación y Apertura Automática de Puertos](creacion-apertura-automatica-puertos.md)
+## [Creación y Apertura Automática de Puertos](Barra de IPs.md)
 
 La creación y apertura de puertos es un requisito fundamental para permitir que otros jugadores se conecten a tu servidor de Minecraft. Shadow-Network simplifica este proceso al ofrecer una funcionalidad de creación y apertura automática de puertos. Nuestra aplicación detectará tu enrutador y realizará los ajustes necesarios para abrir los puertos requeridos. Esto significa que no tendrás que lidiar con configuraciones complicadas o riesgos de seguridad. ¡Deja que Shadow-Network se encargue de los detalles técnicos para que puedas disfrutar de tu servidor sin preocupaciones!
 
